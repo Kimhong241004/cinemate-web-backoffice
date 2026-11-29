@@ -1033,7 +1033,7 @@ export const en = {
 
   // Not Found
   notFound: {
-    title: '404 - Page Not Found',
+    title: '404 - Page Not Found !',
     message: "The page you're looking for doesn't exist or has been moved.",
     goHome: 'Go to Dashboard',
     goBack: 'Go Back',
